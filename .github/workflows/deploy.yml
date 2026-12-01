@@ -72,11 +72,11 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
-      - name: Install Dependencies
-        run: |
-          bundle config set --local frozen 
-          bundle config set --local deployment false
-          bundle install
+      # - name: Install Dependencies
+      #   run: |
+      #     bundle config set --local frozen 
+      #     bundle config set --local deployment false
+      #     bundle install
       - name: Setup Python 🐍
         uses: actions/setup-python@v7
         with:
