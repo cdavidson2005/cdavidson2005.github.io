@@ -25,6 +25,16 @@ profiles:
 ---
 
 <div class="social">
-  <div class="contact-icons">{% include social.liquid %}</div>
+  <div class="contact-icons">
+    {% if site.data.socials.email %}
+    <a href="mailto:{{ site.data.socials.email }}" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    {% endif %}
+    {% if site.data.socials.linkedin_username %}
+    <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    {% endif %}
+    {% if site.data.socials.github_username %}
+    <a href="https://github.com/{{ site.data.socials.github_username }}" title="GitHub"><i class="fa-brands fa-github"></i></a>
+    {% endif %}
+  </div>
   <div class="contact-note">{{ site.contact_note }}</div>
 </div>
