@@ -5,8 +5,6 @@ nav: true
 nav_order: 3
 permalink: /about/
 
-social: true
-
 profiles:
   - align: right
     image: profile_pic.PNG
@@ -25,3 +23,8 @@ profiles:
       <p>123 your address street</p>
       <p>Your City, State 12345</p>
 ---
+
+<div class="social">
+  <div class="contact-icons">{% include social.liquid %}</div>
+  <div class="contact-note">{{ site.contact_note }}</div>
+</div>
