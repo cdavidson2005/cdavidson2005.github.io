@@ -5,7 +5,7 @@ permalink: /
 subtitle: GEOINT Analyst, GIS and Remote Sensing Analyst, Data Scientist, Statistician
 
 profile:
-  align: left
+  align: right
   image: profile_pic.PNG
   image_circular: false # crops the image to make it circular
   # more_info: >
@@ -29,9 +29,11 @@ latest_posts:
 
 # Education
 
-### University of California, Los Angeles**
+### University of California, Los Angeles
 **September 2024 - June 2027**
+
 B.S. in Statistics and Data Science
+
 Minor in Geographic Infromation Systems and Technologh
 
 # Experiences
@@ -46,14 +48,18 @@ Intelligence Analyst Intern
 ### Applied Research Laboratory (ARL) at the University of Hawaii at Manoa
 ### Pacific Intelligence Innovation Initiative (P3I)
 **June 2026 - August 2026**
+
 Student Research Intern
+
 - Specialties:
   - Real-Time Kinematic Positioning Optimization
 
 ### Stephen and Isabella Stevens World Peace Foundation 
 ### Hawaii Pacific Model United Nations
 **May 2024 - November 2026**
+
 Crisis Director
+
 - Specialties / Committees
   - U.S. Naval Development (U.S. House Specialized Committee)
   - Red Hill Fuel Crisis (Hawaii Local Specialized Committee)
