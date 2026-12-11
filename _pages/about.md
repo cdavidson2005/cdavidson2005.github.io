@@ -5,6 +5,8 @@ nav: true
 nav_order: 3
 permalink: /about/
 
+social: true
+
 profiles:
   - align: right
     image: profile_pic.PNG
