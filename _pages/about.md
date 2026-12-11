@@ -16,7 +16,6 @@ profiles:
       <p>Your City, State 12345</p>
   - align: left
     image: profile_pic.PNG
-    content: profile.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>555 your office number</p>
