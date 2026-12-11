@@ -10,4 +10,8 @@ children:
   - title: divider
   - title: West Oahu Remote Sensing
     permalink: /landsat_oahu/
+  - title: Real-Time Kinematic Positioning
+    permalink: /rtk/
+  - title: U.S. Drone Strike Analysis
+    permalink: /drones/
 ---
