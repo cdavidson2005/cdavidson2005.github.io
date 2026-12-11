@@ -14,7 +14,7 @@ Real-time kinematic positioning (RTK) is a method of positional correction for g
 Thank you to Kainani Santos for serving as a wonderful research mentor. Thank you to the Applied Research Laboratory (ARL) at the University of Hawaii at Manoa for having me as a summer research intern. Thank you to Rona, Tim, Jason, Moses, and the whole Pacific Intelligence Innovation Initiative (P3I) network for sponsoring my work. All rights reserved to the ARL.
 
 <p align="center">
-  <img src="/assets/img/ARL-UH_QuadChart - Connor Davidson.png" width="1000">
+  <img src="/assets/img/ARL-UH_QuadChart - Connor Davidson.png" width="900">
 </p>
 
 
