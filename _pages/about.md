@@ -7,11 +7,11 @@ permalink: /about/
 
 profiles:
   - align: right
-    image: profile_pic.PNG
+    image: Ireland.PNG
     content: profile_1.md
     image_circular: false # crops the image to make it circular
   - align: left
-    image: profile_pic.PNG
+    image: Gallifrey.PNG
     content: profile_2.md
     image_circular: false # crops the image to make it circular
 ---
