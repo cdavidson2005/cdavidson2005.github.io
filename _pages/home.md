@@ -40,13 +40,15 @@ Minor in Geographic Infromation Systems and Technologh
 
 ### Huntington Ingalls Industries (HII)
 **June 2025 - Present**
+
 Intelligence Analyst Intern
 - Specialties: 
   - GEOINT
   - OSINT
 
+### Pacific Intelligence Innovation Initiative (P3I):
 ### Applied Research Laboratory (ARL) at the University of Hawaii at Manoa
-### Pacific Intelligence Innovation Initiative (P3I)
+
 **June 2026 - August 2026**
 
 Student Research Intern
@@ -54,7 +56,7 @@ Student Research Intern
 - Specialties:
   - Real-Time Kinematic Positioning Optimization
 
-### Stephen and Isabella Stevens World Peace Foundation 
+### Stephen and Isabella Stevens World Peace Foundation:
 ### Hawaii Pacific Model United Nations
 **May 2024 - November 2026**
 
